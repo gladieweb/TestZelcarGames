@@ -21,7 +21,7 @@ protected:
 	UPROPERTY(Category="Stats", BlueprintReadOnly,ReplicatedUsing = OnRep_Resources)
 	FPlayerResources Resources;
 
-	UPROPERTY(Category="Stats", BlueprintReadOnly,ReplicatedUsing = OnRep_Resources)
+	UPROPERTY(Category="Stats", BlueprintReadOnly,ReplicatedUsing = OnRep_MaxResources)
 	FPlayerResources MaxResources;
 	
 	UPROPERTY(Category="Status", BlueprintReadOnly,ReplicatedUsing=OnRep_Rooted)
